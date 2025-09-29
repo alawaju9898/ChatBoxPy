@@ -3,6 +3,7 @@ from chatterbot.trainers import ChatterBotCorpusTrainer
 from chatterbot_corpus.data import __path__ as corpus_path
 import os
 
+
 # Create chatbot instance
 chatbot = ChatBot(
     'TerminalBot',
